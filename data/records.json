@@ -1,0 +1,14 @@
+[
+    {
+        "utilisateur": "current",
+        "type_mesure": "glycemie",
+        "valeur": "152",
+        "unite": "mg/dL"
+    },
+    {
+        "utilisateur": "current",
+        "type_mesure": "glycemie",
+        "valeur": "120",
+        "unite": "mg/dL"
+    }
+]
